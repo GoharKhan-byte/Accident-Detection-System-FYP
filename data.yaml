@@ -1,0 +1,12 @@
+path: ./dataset
+train: images/train
+val:   images/val
+
+nc: 6
+names:
+  0: person
+  1: motorcycle
+  2: car
+  3: bus
+  4: van
+  5: rickshaw
